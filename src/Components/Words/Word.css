@@ -1,0 +1,168 @@
+.word {
+    margin: 80px auto;
+    padding: 0 80px;
+    position: relative;
+}
+
+.back,
+.next {
+    position: absolute;
+    top: 40%;
+    right: 0;
+    width: 50px;
+    cursor: pointer;
+}
+
+.next {
+    left: 0;
+}
+
+.slider {
+    overflow: hidden;
+}
+
+.slider ul {
+    display: flex;
+    width: 400%;
+    overflow-x: hidden;
+    transition: 0.5s;
+}
+
+.slider ul li {
+    list-style: none;
+    width: 50%;
+    padding: 20px;
+}
+
+.slide {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.20);
+    transition: 0.2s;
+    height: 350px;
+
+}
+
+.slide img {
+    height: 75px;
+    border-radius: 50%;
+    width: 75px;
+    border-color: 5px solid rgb(15, 153, 196);
+    margin-top: 30px;
+    object-fit: cover;
+
+}
+
+.slide:hover {
+    box-shadow: 0 0 20px rgba(107, 102, 102, 0.2);
+}
+
+.slide p {
+    color: rgb(133, 117, 117);
+    margin: 30px;
+    padding-bottom: 40px;
+}
+
+.slide h3 {
+    color: black;
+    font-weight: 800;
+    margin-left: 20px;
+}
+
+.slide span {
+    color: rgb(66, 131, 143);
+    margin-left: 20px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 15px;
+    margin-left: 40px;
+}
+
+@media(max-width:840px) {
+    .word {
+        padding: 0 40px;
+    }
+
+    .back,
+    .next {
+        padding: 10px;
+        width: 50px;
+    }
+
+  .slider ul li{
+    padding: 10px;
+  }
+  .slide {
+    padding: 10px;
+  }
+  .slide img{
+    width: 70px;
+    border: 3px solid rgb(66, 131, 143);;
+  }
+}
+ 
+
+@media(max-width:462px){
+    .slide p{
+        margin: 1px;
+    }
+}
+@media(max-width:320px){
+  .slider ul {
+    width: 800%;
+}
+}
+@media(max-width:470px){
+  .slider ul {
+    width: 800%;
+}
+  .slider ul li{
+    padding: 40px;
+  }
+}
+
+
+
+
+
+
+
+
+@media(max-width:550px){
+    .slide p{
+        margin: 1px;
+        margin-top: 20px;
+    }
+.slide span {
+    margin-left: 1px;
+}
+.slide{
+    margin: -5px;
+}
+    
+}
+@media(max-width:662px){
+  .slide img {
+    height: 75px;
+    width: 85px;
+    margin-top: 10px;
+    margin-left: -30px;
+
+} 
+    .slide p{
+        font-size: 12px;
+    }
+ .slide {
+    padding-left: -20px;
+    height: 300px;
+  }
+
+} 
+
+
+
+
+
+

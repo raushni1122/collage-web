@@ -1,0 +1,11 @@
+.footer{
+    margin: 10px auto;
+    border-top: 1px solid rgb(204, 198, 198);
+    padding: 15px 0;
+    color: rgb(121, 117, 117);
+}
+@media(max-width:800px){
+   .footer{
+    text-align: center;
+   } 
+}

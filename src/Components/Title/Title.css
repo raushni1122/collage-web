@@ -1,0 +1,14 @@
+.title{
+  text-align: center;
+}
+
+.title p {
+  font-size: 18px;
+  color: #5f5d5d;
+}
+
+.title h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #574e4e;
+}

@@ -1,0 +1,37 @@
+.campus{
+   margin: 80px auto;
+   width: 90%;
+   text-align: center; 
+   
+}
+.gallery{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;  
+    
+}
+.gallery img{
+    width: 24%;
+    border-radius: 13px;
+    height: 30vh;
+    
+}
+.campus button{
+    background-color: rgb(211, 215, 219);
+}
+.campus button:hover{
+  background-color: rgb(182, 196, 196);
+  font-weight: 500;
+  font-size: 17px;
+  transition: 0.06s;
+}
+@media(max-width:840px){
+  .gallery{
+    flex-wrap: wrap;
+  }  
+  .gallery img{
+    flex-basis: 49%;
+    margin-bottom: 25px ;
+  }
+}

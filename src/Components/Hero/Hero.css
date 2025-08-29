@@ -1,0 +1,30 @@
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(rgba(8,0,58,0.5),rgba(8,0,58,0.5)) ,url('/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+.hero-text{
+  text-align: center;
+  max-width: 800px;
+}
+.hero-text h1{
+  font-size: 52px;
+  font-weight: 800;
+}
+.hero-text p{
+  padding: 15px;
+  font-weight: 400;
+  color: white;
+}
+@media(max-width:840px){
+  .hero-text h1{
+  font-size: 40px;
+}
+}
+
